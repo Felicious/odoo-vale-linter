@@ -28,7 +28,6 @@ swap:
   defence: defense
   dialogue: dialog
   metre: meter
-  programme: program
   counselling: counseling
   analyse: analyze
   fibre: fiber
@@ -36,12 +35,10 @@ swap:
   enquiry: inquiry
   jewellery: jewelry
   anaesthetise: anesthetize
-  defence: defense
   aeroplane: airplane
   cheque: check
   manoeuvre: maneuver
   enrolment: enrollment
-  licence: license
   marvellous: marvelous
   practised: practiced
   pretence: pretense
@@ -50,24 +47,16 @@ swap:
   focussing: focusing
   travelled: traveled
   aluminium: aluminum
-  jewellery: jewelry
   cancelation: cancellation
   rumour: rumor
-  aluminium: aluminum
-  catalogue: catalog
   defenceless: defenseless
   favourite: favorite
-  harass: harras
+  harrass: harass
   leapt: leaped
   plough: plow
   scepticism: skepticism
   sulphur: sulfur
-  theatre: theater
-  cheque: check
-  pajama: pyjama
-  cheque: check
-  thorough: thru
-  vestige: vestigial
-  organise: organize
+  pyjama: pajama
+  thru: through
   advisor: adviser
-  apology: appology
+  appology: apology
